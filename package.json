@@ -1,0 +1,36 @@
+{
+  "name": "knowb4-decoder",
+  "version": "1.0.0",
+  "description": "knowb4 url decoder",
+  "license": "ISC",
+  "author": "George Gugulea",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "knowb4-decoder": "./index.js"
+  },
+  "pkg": {
+    "scripts": [
+      "index.js",
+      "logger.js",
+      "knowb4_decode.js"
+    ],
+    "assets": [],
+    "outputPath": "dist",
+    "targets": [
+      "node18-linux-x64",
+      "node18-macos-x64",
+      "node18-win-x64"
+    ]
+  },
+  "scripts": {
+    "build": "pkg index.js --targets node18-linux-x64 --output dist/knowb4-decoder-linux && pkg index.js --targets node18-macos-x64 --output dist/knowb4-decoder-macos && pkg index.js --targets node18-win-x64 --output dist/knowb4-decoder-win.exe",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
